@@ -1,0 +1,17 @@
+{
+  "name": "database-task",
+  "version": "1.0.0",
+  "description": "Assignment 13 - Database Task (REST API with Mongoose)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
